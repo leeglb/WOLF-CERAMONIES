@@ -1,7 +1,7 @@
 @font-face {
     font-family: BodoniModa;
     src: url(../fonts/Bodoni_Moda,Montserrat/Bodoni_Moda/BodoniModa-VariableFont_opsz,wght.ttf);
-    font-weight: normal;
+    font-weight: 400 900;
     font-style: normal;
     font-display: swap;
 }
@@ -9,9 +9,17 @@
 @font-face {
     font-family: Montserrat;
     src: url(../fonts/Bodoni_Moda,Montserrat/Montserrat/Montserrat-VariableFont_wght.ttf);
-    font-weight: normal;
+    font-weight: 100 900;
     font-style: normal;
     font-display: swap;
+}
+
+body {
+
+    margin: 0;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
 }
 
 #frontpage-header{
@@ -38,6 +46,9 @@
     color: black;
     font-family: Montserrat, sans-serif;
     cursor: pointer;
+    font-weight: 500;
+    letter-spacing: 0.10em;
+    text-transform: uppercase;
 
 }
 
@@ -62,50 +73,75 @@
 
 #landing-page {
 
+    flex: 1;
     margin: clamp(5rem, 10vh, 8rem) auto;
-    display: flex;
-    flex-direction: column;
-    justify-content: center;
-    align-items: center;
     font-family: Montserrat;
     gap: 0.25rem;
+
+    display: grid;
+    grid-template-columns: 1fr 2fr 1fr;
+    max-width: 1800px;
 }
 
-#name-title,
-#wolf-title,
-#ceremonie-title {
-    
+.left-column > img {
+
+    width: 95%;
+    max-width: 380px;
+    margin-top: 5vh;
+    margin-left: 3vw;
+}
+
+.middle-column {
+
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    align-items: center;
+}
+
+.middle-column #name-title,
+.middle-column #wolf-title,
+.middle-column #ceremonie-title {
+
     margin: 0;
-    
+
 }
 
-#name-title {
-    
+.middle-column #name-title {
+
+    font-family: Montserrat, sans-serif;
     margin-bottom: 1rem;
     font-weight: 500;
     font-size: clamp(2rem, 4vw, 4.5rem);
+    font-optical-sizing: none;
+    font-variation-settings: "opsz" 18;
 }
 
-#wolf-title {
+.middle-column #wolf-title {
 
-    font-size: clamp(4rem, 8vw, 6rem);
+    font-family: BodoniModa, serif;
+    font-size: clamp(5rem, 11vw, 11rem);
+    font-weight: 400;
+    font-optical-sizing: none;
+    font-variation-settings: "opsz" 18;
+    letter-spacing: 0.02em;
     line-height: 0.85;
 }
 
-#ceremonie-div {
+.middle-column #ceremonie-div {
 
     width: fit-content;
     max-width: calc(100vw - 2rem);
 }
 
-#ceremonie-title {
+.middle-column #ceremonie-title {
 
     font-size: clamp(2.4rem, 4.5vw, 4.75rem);
     font-weight: 500;
     letter-spacing: 0.1em;
 }
 
-#landing-page-hr {
+.middle-column #landing-page-hr {
 
     align-self: center;
     border-top: 2px solid #7f7053;
@@ -113,44 +149,65 @@
 
 }
 
-#landing-page-description {
+.middle-column #landing-page-description {
 
     margin-top: 0.7rem;
-    font-size: clamp(1.1rem, 1.4rem, 1.5rem);
-}
-
-#landing-page-location {
-
-    margin-top: 0;
     font-size: clamp(1rem, 1.2rem, 1.3rem);
-    font-weight: 600;
+    font-weight: 300;
+    font-optical-sizing: none;
+    font-variation-settings: "opsz" 13;
+    letter-spacing: 0.07em;
+    text-transform: uppercase;
+    line-height: 20px;
 }
 
-#landing-page-quote-div {
+.middle-column #landing-page-location {
+
+    margin-top: 0rem;
+    font-size: clamp(0.8rem, 0.9rem, 1rem);
+    font-weight: 400;
+    font-optical-sizing: none;
+    font-variation-settings: "opsz" 13;
+    letter-spacing: 0.25em;
+    text-transform: uppercase;
+    line-height: 20px;
+}
+
+.middle-column #landing-page-quote-div {
 
     margin-top: 1.1rem;
     display: flex;
     flex-direction: column;
     justify-content: center;
     align-items: center;
-    
+
 }
 
-#landing-page-quote {
+.middle-column #landing-page-quote {
 
     width: 80%;
     text-align: center;
     font-size: clamp(1rem, 1.2rem, 1.3rem);
     font-style: italic;
+    
+    margin-top: 2rem;
+    
+    font-family: BodoniModa, serif;
+    font-weight: 500;
+    font-optical-sizing: none;
+    font-variation-settings: "opsz" 12;
+    letter-spacing: 0.08em;
+    line-height: 1.5;
 }
 
-#button-form {
+.middle-column #button-form {
 
     display: block;
     width: 47%;
     height: 60px;
     line-height: 40px;
     border: 2px solid #7f7053;
+
     background-color: white;
     font-family: Montserrat;
     font-size: clamp(1rem, 1.1rem, 1.3rem);
@@ -158,24 +215,85 @@
     transition: all 0.35s;
 }
 
-#landing-page-button {
+.middle-column #landing-page-button {
 
     display: block;
     width: 100%;
     height: 60px;
     line-height: 40px;
     border: 2px solid #7f7053;
+
     background-color: white;
     font-family: Montserrat;
     font-size: clamp(1rem, 1.1rem, 1.3rem);
     letter-spacing: 2px;
     transition: all 0.35s;
+    color: black;
 }
 
-
-#landing-page-button:hover {
+.middle-column #landing-page-button:hover {
 
     cursor: pointer;
     color: #fff;
     background: #7f7053;
+}
+
+.right-column {
+
+    padding-top: 8vh;
+    padding-left: 3vw;
+}
+
+.right-column > #right-column-div {
+
+   border-left: 2px solid #7f7053;
+
+   padding-top: 10px;
+   padding-left: clamp(20px, 40px, 45px);
+
+   height: 275px;
+   max-height: 300px;
+
+}
+
+.right-column > #right-column-div > div {
+
+    font-size: clamp(1rem, 1.2rem, 1.3rem);
+}
+
+.right-column > #right-column-div > div > .p2 {
+
+    margin-top: 3rem;
+}
+
+/* Footer Section */
+
+footer {
+
+    width: 95%;
+    margin: 0 auto;
+    margin-top: auto;
+
+
+}
+
+footer > #footer-hr {
+
+    margin-left: 0;
+    max-width: 5%;
+    margin-inline-start: 0;
+    border-top: 2px solid #7f7053;
+}
+
+footer > #footer-div {
+    
+    display: flex;
+    justify-content: space-between;
+    font-family: Montserrat;
+}
+
+footer > #footer-div > #footer-msg1 {
+
+    letter-spacing: 0.1em;
+    
 }

@@ -374,6 +374,8 @@ body {
     font-size: clamp(1rem, 1.1rem, 1.3rem);
     letter-spacing: 2px;
     transition: all 0.35s;
+
+    color: black;
 }
 
 #contact-page-button:hover {
