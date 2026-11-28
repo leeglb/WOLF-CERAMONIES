@@ -126,7 +126,12 @@ body {
 
 #wolf-title {
 
+    font-family: BodoniModa, serif;
     font-size: clamp(3rem, 6vw, 5rem);
+    font-weight: 400;
+    font-optical-sizing: none;
+    font-variation-settings: "opsz" 18;
+    letter-spacing: 0.02em;
     line-height: 0.85;
     white-space: nowrap; /* ensures it stays on one line :) */
 }
@@ -156,14 +161,15 @@ body {
 
 #contact-page-description {
 
+    text-align: center;
     margin-top: 0.7rem;
-    font-size: clamp(1.1rem, 1.4rem, 1.5rem);
+    font-size: clamp(1.1rem, 1.2rem, 1.3rem);
 }
 
 #contact-page-location {
 
     margin-top: 0;
-    font-size: clamp(1rem, 1.2rem, 1.3rem);
+    font-size: clamp(0.9rem, 1.05rem, 1.1rem);
     font-weight: 600;
 }
 
@@ -242,7 +248,11 @@ body {
 
 #contact-form-enquiry-heading {
 
-    font-family: BodoniModa;
+    font-family: BodoniModa, serif;
+    font-weight: 400;
+    font-optical-sizing: none;
+    font-variation-settings: "opsz" 18;
+    letter-spacing: 0.02em;
     font-weight: 600;
     font-size: 3.5rem;
 }

@@ -266,15 +266,23 @@ body {
     border: 1px solid #7f7053;
 }
 
-#my-story-section > p { 
+#my-story-section > #story-box {
 
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    gap: 2rem;
 
+}
+
+#my-story-section > #story-box > #story-one, #story-two {
+
+    width: 90%;
     font-family: Montserrat;
     font-weight: 300;
 
     font-size: 1.1rem;
     word-spacing: 2px;
-    
 }
 
 /* Footer Section */
