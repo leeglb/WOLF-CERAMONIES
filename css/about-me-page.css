@@ -17,7 +17,9 @@
 body {
 
     margin: 0;
-    padding: 0;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
 
 }
 
@@ -25,7 +27,7 @@ body {
 /* Header */
 /* ----------------- */
 
-#frontpage-header {
+#frontpage-header{
 
     width: 70vw;
     margin-inline: auto;
@@ -37,38 +39,33 @@ body {
     display: flex;
     align-items: center;
     justify-content: center;
-
     margin-top: clamp(1rem, 3vw, 2rem);
-
     gap: clamp(1rem, 5vw, 5rem);
-
     white-space: nowrap;
 }
 
 #front-page-nav > a {
 
     position: relative;
-
     text-decoration: none;
     color: black;
-
     font-family: Montserrat, sans-serif;
-
     cursor: pointer;
+    font-weight: 500;
+    letter-spacing: 0.10em;
+    text-transform: uppercase;
+
 }
 
 #front-page-nav > a::after {
 
     content: '';
-
     position: absolute;
-
+    align-self: center;
     width: 0;
     height: 2px;
-
     bottom: -2px;
     left: 0;
-
     background-color: #7f7053;
 
     transition: width 0.35s ease-in-out;
@@ -86,6 +83,7 @@ body {
 #about-section {
 
     width: min(85%, 1200px);
+    
     margin-inline: auto;
     margin-top: clamp(2rem, 3vw, 3rem);
     display: grid;
@@ -97,7 +95,7 @@ body {
 
 #about-section > #about-text hr {
 
-    margin: 0;
+    margin: 0 auto;
     width: 10%;
 
     border: 1px solid #7f7053;
@@ -114,7 +112,7 @@ body {
 
     line-height: 1.8rem;
     width: 100%;
-
+    text-align: center;
     
 }
 
@@ -126,14 +124,15 @@ body {
 
 #about-section > #about-text h3 {
 
-    margin: 0;
-    font-family: BodoniModa;
+    font-size: clamp(1rem, 1.2rem, 1.3rem);
     font-style: italic;
-
-    font-size: clamp(1.2rem, 1.3rem, 1.4rem);
-    font-weight: 575;
-
-    word-spacing: 2px;
+    
+    font-family: BodoniModa, serif;
+    font-weight: 500;
+    font-optical-sizing: none;
+    font-variation-settings: "opsz" 12;
+    letter-spacing: 0.08em;
+    line-height: 1.5;
 }
 
 #about-section > #about-text p {
@@ -161,10 +160,9 @@ body {
 
     background-color: #F7F2EC;
     width: min(85%, 1200px);
-    height: clamp(15rem, 15vh, 20rem);
     
     margin: 0 auto;
-    margin-top: clamp(2rem, 4vw, 3rem);
+    margin-top: 3rem;
 }
 
 #approach-section > #approach-heading {
@@ -194,6 +192,7 @@ body {
     align-items: stretch; 
     text-align: center;
     gap: clamp(2rem, 2.5rem, 3rem);
+    padding: 20px;
     
 }
 
@@ -201,7 +200,6 @@ body {
     
     text-align: center;
     width: clamp(12vw, 15vw, 17vw);
-    height: auto;
     
 }
 
@@ -242,10 +240,12 @@ body {
 
 #my-story-section { 
 
+    margin-top: 3rem;
+
     width: min(85%, 1200px);
 
     margin-inline: auto;
-    margin-top: clamp(2rem, 4vw, 3rem);
+
     
 }
 
@@ -289,9 +289,10 @@ body {
 
 footer {
 
-    width: 95%;
-    margin: 0 auto;
-    margin-top: clamp(2rem, 4vw, 3rem);
+    width: min(85%, 1200px);
+
+    /* : top right bottom left */
+    margin: auto auto 0 auto;
 }
 
 footer > #footer-hr {

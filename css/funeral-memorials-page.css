@@ -38,6 +38,9 @@
     color: black;
     font-family: Montserrat, sans-serif;
     cursor: pointer;
+    font-weight: 500;
+    letter-spacing: 0.10em;
+    text-transform: uppercase;
 
 }
 

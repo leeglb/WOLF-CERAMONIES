@@ -17,11 +17,9 @@
 html,
 body {
     margin: 0;
-    min-height: 100%;
-}
-
-body {
     min-height: 100vh;
+    display: flex;
+    flex-direction: column;
     overflow-x: hidden;
 }
 
@@ -49,6 +47,9 @@ body {
     color: black;
     font-family: Montserrat, sans-serif;
     cursor: pointer;
+    font-weight: 500;
+    letter-spacing: 0.10em;
+    text-transform: uppercase;
 
 }
 
@@ -83,7 +84,7 @@ body {
 
     gap: clamp(2rem, 4vw, 5rem);
 
-    max-width: 1500px;
+    width: min(85%, 1200px);
 
     margin: clamp(2rem, 3rem, 4rem) auto;
     padding: 0 clamp(1rem, 3vw, 3rem);
@@ -161,16 +162,25 @@ body {
 
 #contact-page-description {
 
+    font-size: clamp(1rem, 1.1rem, 1.2rem);
     text-align: center;
-    margin-top: 0.7rem;
-    font-size: clamp(1.1rem, 1.2rem, 1.3rem);
+    margin-top: 0rem;
+    font-weight: 400;
+    font-optical-sizing: none;
+    font-variation-settings: "opsz" 13;
+    
 }
 
 #contact-page-location {
 
-    margin-top: 0;
-    font-size: clamp(0.9rem, 1.05rem, 1.1rem);
-    font-weight: 600;
+    text-align: center;
+    margin-top: 0rem;
+    font-size: clamp(0.8rem, 0.9rem, 1rem);
+    font-weight: 400;
+    font-optical-sizing: none;
+    font-variation-settings: "opsz" 13;
+    text-transform: uppercase;
+
 }
 
 #contact-page-text-div > img {
@@ -185,12 +195,15 @@ body {
 
 #contact-page-text-div > #arrange-funeral-text {
 
-    max-width: 380px;
-    line-height: 1.8;
-    font-family: BodoniModa;
-    font-weight: 575;
+    font-size: clamp(1rem, 1.2rem, 1.3rem);
     font-style: italic;
-    font-size: clamp(1.2rem, 1.3rem, 1.4rem);
+    
+    font-family: BodoniModa, serif;
+    font-weight: 500;
+    font-optical-sizing: none;
+    font-variation-settings: "opsz" 12;
+    letter-spacing: 0.08em;
+    line-height: 1.5;
 }
 
 #contact-page-text-div > #image-caption {
@@ -202,6 +215,10 @@ body {
     font-style: italic;
     letter-spacing: 0.08rem;
     transform: translateY(-6rem);
+    font-optical-sizing: none;
+    font-variation-settings: "opsz" 12;
+    letter-spacing: 0.08em;
+    line-height: 1.5;
     
 }
 
@@ -442,8 +459,8 @@ body {
 
 footer {
 
-    width: 95%;
-    margin: 0 auto;
+    width: min(85%, 1200px);
+    margin: auto auto 0 auto;
 }
 
 footer > #footer-hr {
